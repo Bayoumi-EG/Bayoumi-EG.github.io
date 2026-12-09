@@ -1,0 +1,1 @@
+import{D as i,d as r,n as o,v as s}from"./chunk-7WV5FHQX.js";function h(e){e||(e=s(i));let u=new r(t=>{if(e.destroyed){t.next();return}return e.onDestroy(t.next.bind(t))});return t=>t.pipe(o(u))}var n={gelato:"\u{1F366}",cakes:"\u{1F382}",desserts:"\u{1F36E}",juices:"\u{1F379}"};function M(e){return e&&e in n?n[e]:n.gelato}export{h as a,M as b};

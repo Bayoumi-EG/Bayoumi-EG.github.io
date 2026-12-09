@@ -4,13 +4,13 @@
 > علامة تجارية تراثية سكندرية متخصصة في الجيلاتي الطبيعي منذ عام 1925، ومقرها حي محرم بك بالإسكندرية.
 
 ## Navigation (الأقسام)
-- [Home (الرئيسية)](https://bayoumi-eg.github.io/)
-- [Our Story (قصتنا)](https://bayoumi-eg.github.io/story)
-- [Our Menu (قائمة الطعام)](https://bayoumi-eg.github.io/menu)
+- [Home (الرئيسية)](https://bayoumi-gelato.com/)
+- [Our Story (قصتنا)](https://bayoumi-gelato.com/story/)
+- [Our Menu (قائمة الطعام)](https://bayoumi-gelato.com/menu/)
 
 ## Brand Info & Metadata (معلومات العلامة التجارية)
 - **Official Name:** جيلاتي بيومي (Bayoumi Gelato)
-- **Website URL:** https://bayoumi-eg.github.io
+- **Website URL:** https://bayoumi-gelato.com/
 - **Founding Date:** 1925 (Mobile cart) / 1954 (Zain El Abdeen shop)
 - **Primary Location:** Moharam Bey, Alexandria, Egypt
 - **Key Offering:** Natural Gelato made from fresh milk and real fruits (الجيلاتي الطبيعي باللبن الطازج والفاكهة الطبيعية).
