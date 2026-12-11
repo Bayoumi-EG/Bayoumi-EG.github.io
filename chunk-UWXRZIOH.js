@@ -1,1 +1,0 @@
-import{F as o,P as s,Z as i,f as r}from"./chunk-MXT5BYU7.js";function h(e){e||(e=s(i));let u=new r(t=>{if(e.destroyed){t.next();return}return e.onDestroy(t.next.bind(t))});return t=>t.pipe(o(u))}var n={gelato:"\u{1F366}",cakes:"\u{1F382}",desserts:"\u{1F36E}",juices:"\u{1F379}"};function M(e){return e&&e in n?n[e]:n.gelato}export{h as a,M as b};
