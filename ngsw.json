@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797032506348,
+  "timestamp": 1797095594780,
   "index": "/index.csr.html",
   "assetGroups": [
     {
@@ -11,6 +11,7 @@
         "ignoreVary": true
       },
       "urls": [
+        "/assets/i18n/ar.json",
         "/chunk-2J5JD2KT.js",
         "/chunk-2OMXMGDO.js",
         "/chunk-3DAKJXBV.js",
@@ -28,7 +29,7 @@
         "/favicon.ico",
         "/index.csr.html",
         "/index.html",
-        "/main-7XCK6LB2.js",
+        "/main-I2DUUS7C.js",
         "/manifest.webmanifest",
         "/polyfills-ERLYOUQC.js",
         "/styles-LJ5OYPIZ.css"
@@ -47,7 +48,6 @@
         "/assets/fonts/cairo/Cairo-Medium.woff2",
         "/assets/fonts/cairo/Cairo-Regular.woff2",
         "/assets/fonts/cairo/Cairo-SemiBold.woff2",
-        "/assets/i18n/ar.json",
         "/assets/images/cream-gelato.webp",
         "/assets/images/header-side-graphic.svg",
         "/assets/images/icons/android-icon-144x144.png",
@@ -206,12 +206,12 @@
     "/chunk-XN2TX2TB.js": "1c3fb58df3ff04c7ddee91e08aa9ca75563f84f1",
     "/chunk-Y5LHDDRY.js": "75e4efa297b1cf1d120b67fe1df0b8edee6a4fa6",
     "/favicon.ico": "b42af9ebafc3ef29c3cc92c2f7346aca1375dd7e",
-    "/index.html": "04442753e72abfaa9984d1f7fa37dab983ac2466",
-    "/main-7XCK6LB2.js": "77d5a4afe5c8e396640ef15719ea0454998c0649",
+    "/index.html": "9adb4a3b9700da76a9ca4eca50b302dfa2184084",
+    "/main-I2DUUS7C.js": "c1a6a48f6a395749eb25cc0c522e0a8229bcbf90",
     "/manifest.webmanifest": "86d85a3823ab1a61996e241b2b918c7b8605aca8",
     "/polyfills-ERLYOUQC.js": "a5955bd090cb03ab54dd7dfcd8139ab0a8d8dd7f",
     "/styles-LJ5OYPIZ.css": "963abc4385bf60b3143c52b47f05e3d5a43e16ec",
-    "/index.csr.html": "ac3610fde36463ed3f67304f22d6019ee362e68d"
+    "/index.csr.html": "bc00ee95ef403fd951bf0947b1e8bcdcef5fde44"
   },
   "navigationUrls": [
     {
