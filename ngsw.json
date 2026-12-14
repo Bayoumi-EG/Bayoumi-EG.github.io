@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797251742859,
+  "timestamp": 1797257101986,
   "index": "/index.csr.html",
   "assetGroups": [
     {
@@ -222,7 +222,7 @@
     "/chunk-ZEDHG7ZZ.js": "1f0030f19470dec921190fd7f86092d080bd51e0",
     "/chunk-ZOL2UZSV.js": "333ebf7821722ca14278154f3f82a6e5dbbf9560",
     "/favicon.ico": "0cc1b7de0d1e8a3999ba389aeb8aabcb019584f6",
-    "/index.html": "210c00eac4bb248cfe2a4ceea492a95bf14871d6",
+    "/index.html": "cefcf561c0df1096b484f558e04cafb2774908ef",
     "/main-MYODSWE4.js": "81a18647e3c808e2db6ff4a5c3f3d048e160d0e7",
     "/manifest.webmanifest": "405a3cae78b0420bfcf7ac6565d4e1587ac6a16d",
     "/polyfills-ERLYOUQC.js": "a5955bd090cb03ab54dd7dfcd8139ab0a8d8dd7f",
@@ -244,7 +244,15 @@
     },
     {
       "positive": false,
-      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/review$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/review\\/.*$"
     }
   ],
   "navigationRequestStrategy": "freshness"
