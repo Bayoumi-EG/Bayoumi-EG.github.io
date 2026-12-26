@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798293578850,
+  "timestamp": 1798296573631,
   "index": "/index.csr.html",
   "assetGroups": [
     {
@@ -29,7 +29,7 @@
         "/favicon.ico",
         "/index.csr.html",
         "/index.html",
-        "/main-WF4M2CNE.js",
+        "/main-BPGTZLU3.js",
         "/manifest.webmanifest",
         "/polyfills-ERLYOUQC.js",
         "/styles-XQINJ4WG.css"
@@ -132,7 +132,7 @@
     "/assets/fonts/cairo/Cairo-Medium.woff2": "c213e03cda738e4cf3f0538df36dd7b8b461eae8",
     "/assets/fonts/cairo/Cairo-Regular.woff2": "63467608b5608c552608867c8a7977ae255a30ec",
     "/assets/fonts/cairo/Cairo-SemiBold.woff2": "de9b5ee86764c5b443f18e6990ac80562588af3d",
-    "/assets/i18n/ar.json": "941cf30b376966f41b7504bad865a3c9f5e9f203",
+    "/assets/i18n/ar.json": "3ab9c5adcfb8da439daed55a3e8f9e6556df3ac2",
     "/assets/images/cream-gelato.webp": "e3ed649ca6c8d4c0c5cf164f924a95ff0285bb0f",
     "/assets/images/header-side-graphic.svg": "a46cdb58fb1a1e80993244945ef80b729e29df8c",
     "/assets/images/icons/favicon-16.png": "7c7840992fc7022df1d6dec133a083df526e4c8a",
@@ -222,12 +222,12 @@
     "/chunk-XJJZU5E4.js": "adc8a2861ce7b18a9cba16500810ddfc617a5247",
     "/chunk-ZOG2BUTN.js": "d5d90225cc2639f397bea16da86101c91fd417af",
     "/favicon.ico": "0cc1b7de0d1e8a3999ba389aeb8aabcb019584f6",
-    "/index.html": "84cac60d3546f91ae7138cbe0f513da7a4e4fdb1",
-    "/main-WF4M2CNE.js": "55366a3dfe4fed1470663af9fa6461cdb8f82992",
+    "/index.html": "bfb97181b00bde71d066258f5a3480650f994fc9",
+    "/main-BPGTZLU3.js": "80b2c67d02365fbf0ed8f5fcf7892144e275164b",
     "/manifest.webmanifest": "405a3cae78b0420bfcf7ac6565d4e1587ac6a16d",
     "/polyfills-ERLYOUQC.js": "a5955bd090cb03ab54dd7dfcd8139ab0a8d8dd7f",
     "/styles-XQINJ4WG.css": "108aa268f9c255b2b44d3c56fb86c960e2c67e43",
-    "/index.csr.html": "a6c0d9bcc184bcf5874f6f7ec84b7d750c846f05"
+    "/index.csr.html": "2ee23ea506f6ce2e544cd72bf565b7ac270f593a"
   },
   "navigationUrls": [
     {
