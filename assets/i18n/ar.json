@@ -24,7 +24,7 @@
     "menu": "المنيو",
     "story": "قصتنا",
     "branches": "الفروع",
-    "contact": "اتصل بنا"
+    "contact": "تواصل معنا"
   },
   "hero": {
     "imageAlt": "صورة جيلاتي",
@@ -165,6 +165,7 @@
   "social": {
     "emailLabel": "البريد الإلكتروني",
     "instagramLabel": "إنستجرام",
+    "tiktokLabel": "تيك توك",
     "linkedinLabel": "لينكدإن",
     "facebookLabel": "فيسبوك"
   },
