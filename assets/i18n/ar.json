@@ -232,6 +232,11 @@
     "customerPhonePlaceholder": "مثال: 01223456789",
     "deliveryAddressLabel": "عنوان التوصيل أو المنطقة",
     "deliveryAddressPlaceholder": "مثال: محرم بك، ش الرصافة — أو اكتب: سأرسل الموقع على واتساب",
+    "deliveryZoneLabel": "المنطقة (لتقدير رسوم التوصيل)",
+    "deliveryZoneOther": "منطقة أخرى — تُحدد الرسوم عند التأكيد",
+    "deliveryFeeEstimatedNote": "تشمل رسوم توصيل تقديرية ~{{fee}} ج.م (تُأكد قبل التحضير)",
+    "minOrderWarning": "الحد الأدنى للتوصيل لمنطقة {{zone}} هو {{min}} ج.م — متبقي {{remaining}} ج.م لإتمام الطلب.",
+    "addMoreForMinOrder": "أضف أصنافاً من المنيو",
     "orderNotesLabel": "ملاحظات إضافية على الطلب",
     "orderNotesPlaceholder": "مثال: مطلوب ملاعق إضافية، كتابة إهداء على التورتة...",
     "storageHint": "💾 تُحفظ بياناتك محلياً لتسريع طلباتك القادمة"
