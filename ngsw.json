@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798709104057,
+  "timestamp": 1798711939128,
   "index": "/index.csr.html",
   "assetGroups": [
     {
@@ -29,7 +29,7 @@
         "/favicon.ico",
         "/index.csr.html",
         "/index.html",
-        "/main-22TBGLTJ.js",
+        "/main-P4RUIBMZ.js",
         "/manifest.webmanifest",
         "/polyfills-ERLYOUQC.js",
         "/styles-DF6ZAFLP.css"
@@ -130,6 +130,8 @@
         "/assets/images/menu/thumbs/strawberry.webp",
         "/assets/images/menu/thumbs/tamr-hendi.webp",
         "/assets/images/old-gelato-cart.webp",
+        "/assets/images/payments/instapay.webp",
+        "/assets/images/payments/vodafone-cash.webp",
         "/assets/images/reviews/reviewer-1.webp",
         "/assets/images/reviews/reviewer-2.webp",
         "/assets/images/reviews/reviewer-3.webp",
@@ -152,7 +154,7 @@
     "/assets/fonts/cairo/Cairo-Medium.woff2": "c213e03cda738e4cf3f0538df36dd7b8b461eae8",
     "/assets/fonts/cairo/Cairo-Regular.woff2": "63467608b5608c552608867c8a7977ae255a30ec",
     "/assets/fonts/cairo/Cairo-SemiBold.woff2": "de9b5ee86764c5b443f18e6990ac80562588af3d",
-    "/assets/i18n/ar.json": "e28509a8351dad5ea71c9a91b7bc7fe502fc577b",
+    "/assets/i18n/ar.json": "f28bc6979a6c6578f56f11b8391ca66eb59de795",
     "/assets/images/cream-gelato.webp": "e3ed649ca6c8d4c0c5cf164f924a95ff0285bb0f",
     "/assets/images/header-side-graphic.svg": "a46cdb58fb1a1e80993244945ef80b729e29df8c",
     "/assets/images/icons/favicon-16.png": "7c7840992fc7022df1d6dec133a083df526e4c8a",
@@ -235,6 +237,8 @@
     "/assets/images/menu/thumbs/strawberry.webp": "8a7392481904bb52b174902bcd1ccc0a50fe5a86",
     "/assets/images/menu/thumbs/tamr-hendi.webp": "75a9d302faf74c09a14c81673042a2db09222741",
     "/assets/images/old-gelato-cart.webp": "41d8df2997cefe4e8f864f9ec0852e9b03e62760",
+    "/assets/images/payments/instapay.webp": "bd3eccf9940cf4c7352a6b3ba0e8f29b56d1e2ae",
+    "/assets/images/payments/vodafone-cash.webp": "b6d69f2f0141518c5c5228582f5e517fe6c45f62",
     "/assets/images/reviews/reviewer-1.webp": "1cdb00bf87cb1564662f78219d2abebe2fae826a",
     "/assets/images/reviews/reviewer-2.webp": "7687952264118443cf330b50201e9ad3f448f792",
     "/assets/images/reviews/reviewer-3.webp": "ef5018cb4a0f5caa984230a309f95adb3d351048",
@@ -262,12 +266,12 @@
     "/chunk-YYTOXIRD.js": "c141f30ae42c5dc13788faf6867da97279bc2b2a",
     "/chunk-ZSD2JJSC.js": "dcd17b506d11a801c847a0c3da04a25da4b4a63f",
     "/favicon.ico": "0cc1b7de0d1e8a3999ba389aeb8aabcb019584f6",
-    "/index.html": "f2ea9a3a2466e51c3dbf45a375a02ded3e26ddc9",
-    "/main-22TBGLTJ.js": "d733108300a22838a439f7ad6535c8f592184277",
+    "/index.html": "991352df5005890fd42b175d1a7e8cdc317af8fb",
+    "/main-P4RUIBMZ.js": "5f3a10388e5a3e35cd471c92f37be0dfadb6849c",
     "/manifest.webmanifest": "405a3cae78b0420bfcf7ac6565d4e1587ac6a16d",
     "/polyfills-ERLYOUQC.js": "a5955bd090cb03ab54dd7dfcd8139ab0a8d8dd7f",
     "/styles-DF6ZAFLP.css": "cd60c982c4be457f6a7d32a192d8a5efa2c8a872",
-    "/index.csr.html": "780f06e0bf69a84a72a0c0cdef098df924b5db37"
+    "/index.csr.html": "2712dc0015fcc2deeab2a11edab8371687da27b8"
   },
   "navigationUrls": [
     {
