@@ -117,6 +117,7 @@
   "branches": {
     "mapTitle": "جيلاتي بيومي",
     "mapEmbedUrl": "https://maps.google.com/maps?q=جيلاتي%20بيومي%20محرم%20بك&t=&z=15&ie=UTF8&iwloc=&hl=ar&output=embed",
+    "mapFallbackHint": "اضغط هنا لفتح خريطة الفرع على خرائط جوجل",
     "openFrom": "المواعيد:",
     "statusOpen": "مفتوح الآن",
     "statusClosed": "مغلق الآن",
@@ -211,6 +212,7 @@
     "backToCart": "رجوع للسلة",
     "step1Label": "الخطوة 1 من 2 · مراجعة السلة",
     "step2Label": "الخطوة 2 من 2 · بيانات الاستلام والتوصيل",
+    "closedBanner": "المحل مغلق حالياً — نفتح الساعة 11 ص. يمكنك إرسال طلبك كطلب مسبق.",
     "detailsTitle": "بيانات الطلب",
     "sendWhatsAppShort": "اطلب عبر واتساب",
     "sendOrderWhatsApp": "إرسال الطلب للفرع عبر واتساب",
@@ -230,9 +232,9 @@
     "customerNameLabel": "الاسم",
     "customerNamePlaceholder": "مثال: م. أحمد بيومي",
     "customerPhoneLabel": "رقم الهاتف / الواتساب للتواصل",
-    "customerPhonePlaceholder": "مثال: 01223456789",
+    "customerPhonePlaceholder": "01223456789",
     "deliveryAddressLabel": "عنوان التوصيل أو المنطقة",
-    "deliveryAddressPlaceholder": "مثال: محرم بك، ش الرصافة — أو اكتب: سأرسل الموقع على واتساب",
+    "deliveryAddressPlaceholder": "محرم بك، ش الرصافة (أو سأرسل الموقع)",
     "deliveryZoneLabel": "المنطقة (لتقدير رسوم التوصيل)",
     "deliveryZoneOther": "منطقة أخرى — تُحدد الرسوم عند التأكيد",
     "deliveryFeeEstimatedNote": "تشمل رسوم توصيل تقديرية ~{{fee}} ج.م (تُأكد قبل التحضير)",
@@ -282,9 +284,9 @@
     "categories": {
       "all": "الكل",
       "gelato": "جيلاتي",
-      "cakes": "تورتات جيلاتي",
-      "desserts": "أطباق الحلو",
-      "juices": "عصائر طبيعية"
+      "cakes": "تورتات",
+      "desserts": "الحلو",
+      "juices": "عصائر"
     }
   },
   "faq": {
